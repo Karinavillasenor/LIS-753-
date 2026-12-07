@@ -34,7 +34,7 @@ ul {
     border-radius: 2px; 
 }
 
-.about-me-section {
+.about-fairy-tales {
     background: gray; 
     color: white;
     margin: 16px;
@@ -44,12 +44,12 @@ ul {
     vertical-align: top; 
 }
 
-#about-me {
+#about-fairy-tales {
     border: 4px solid pink;
 
 } 
 
-#about-my-reading {
+#about-my-favorites {
     border: 4px solid pink;
 }
 
