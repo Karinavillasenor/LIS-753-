@@ -1,5 +1,5 @@
 body {
-    background: rgb(185, 171, 171)
+    background: white
 }
 
 h1,h2 { 
@@ -44,7 +44,7 @@ ul {
     vertical-align: top; 
 }
 
-#about-my-favorites {
+#about-fairy-tales {
     border: 4px solid pink;
 
 } 
