@@ -57,6 +57,12 @@ ul {
     border: 4px solid pink;
 }
 
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 #main-navigation ul li a {
     padding: 5px 12px; 
     background-color: gray;
@@ -168,11 +174,7 @@ main aside {
     margin-bottom: 60px;
 }
 
-img {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
+
 
 
     
